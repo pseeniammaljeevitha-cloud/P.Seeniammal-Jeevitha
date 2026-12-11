@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My First Website</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial;
+  background-color: #fff0f5;
+  padding-top: 80px;
+}
+h1 { color: #d63384; }
+p { font-size: 18px; }
+button {
+  padding: 10px 20px;
+  background-color: #d63384;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<h1>Vanakkam! 🙏</h1>
+<h2>Naanga P. Seeniammal - Jeevitha</h2>
+<p>Idhu enoda first website.
+<button onclick="alert('Super! Work aagudhu!')">Click Pannunga</button>
+
+</body>
+</html>
